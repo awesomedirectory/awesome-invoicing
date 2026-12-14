@@ -60,7 +60,7 @@
 
 * [TaxJar](https://www.taxjar.com) - Sales tax automation for e-commerce.
 * [Avalara](https://www.avalara.com) - Enterprise tax compliance and e-invoicing.
-* [Sorgera](https://services.sorgera.com) - Free browser validation for Peppol, PINT, ZUGFeRD, XRechnung, Factur-X and KSeF, with no-code PDF templates in Sorgera Studio and paid REST API access.
+* [Sorgera](https://services.sorgera.com) - Free browser validation for Peppol, PINT, ZUGFeRD, XRechnung, Factur-X and KSeF, with no-code PDF templates in Sorgera Studio and prepaid or monthly API access.
 * [Stripe Tax](https://stripe.com/tax) - Automated tax calculation and filing.
 
 ## Cross-border Payments
