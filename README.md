@@ -66,6 +66,7 @@
 *Bank and pay across currencies and entity types.*
 
 * [Wise](https://wise.com) - Low-fee international payments and multi-currency accounts.
+* [SwapRoute Pay](https://botshelfvampire.com/swaproute-pay/?lang=en) - Non-custodial payment links and QR codes for receiving USDC or USDT, paid directly to the recipient wallet (0.25% fee).
 * [Mercury](https://mercury.com) - Banking platform built for startups.
 * [Deel](https://www.deel.com) - Compliant international contractor and employee payments.
 
