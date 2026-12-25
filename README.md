@@ -20,6 +20,7 @@
 
 * **[TaxInvoicer](https://taxinvoicer.com)** - Professional invoice management with client portal, PDF generation, automatic calculations, and Stripe integration.
 * [FreshBooks](https://freshbooks.com) - Accounting and invoicing for self-employed professionals and small teams.
+* [Wasooli.Online](https://wasooli.online) - Recurring billing and fee collection for gyms, housing societies and schools in Pakistan, with WhatsApp bills and 1LINK 1Bill and Raast payments.
 * [Wave](https://waveapps.com) - Free invoicing and accounting for freelancers and small businesses.
 * [Zoho Invoice](https://www.zoho.com/invoice) - Free online invoicing software with multi-currency support.
 * [Invoice Ninja](https://invoiceninja.com) - Open-source invoicing platform with self-hosting option.
