@@ -60,6 +60,7 @@
 
 * [TaxJar](https://www.taxjar.com) - Sales tax automation for e-commerce.
 * [Avalara](https://www.avalara.com) - Enterprise tax compliance and e-invoicing.
+* [Liebreich XRechnung CLI](https://github.com/Liebreich-Software/xrechnung-cli) - Zero-dep MIT CLI validator for German XRechnung 3.0.2 (UBL/CII), ZUGFeRD 2.3 PDFs & EN 16931 with SARIF and JUnit output.
 * [Stripe Tax](https://stripe.com/tax) - Automated tax calculation and filing.
 
 ## Cross-border Payments
