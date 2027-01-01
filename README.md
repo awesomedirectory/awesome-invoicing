@@ -23,6 +23,7 @@
 * [Wave](https://waveapps.com) - Free invoicing and accounting for freelancers and small businesses.
 * [Zoho Invoice](https://www.zoho.com/invoice) - Free online invoicing software with multi-currency support.
 * [Invoice Ninja](https://invoiceninja.com) - Open-source invoicing platform with self-hosting option.
+* [Kyno Studio](https://www.kynocreative.com/) - Free browser invoice generator and simple bookkeeping ledger; no signup, no watermark, nothing uploaded. (maker)
 * [Bill.com](https://bill.com) - SMB-focused AP and AR automation.
 
 ## Accounts Receivable Automation
